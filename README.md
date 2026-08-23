@@ -613,6 +613,7 @@ A curated list of Swift packages, libraries, tools, and learning resources for A
 
 - [Swift Package Index](https://swiftpackageindex.com/) - Discover Swift packages by platform, compatibility, and maintenance status.
 - [Open Source Updates for Swift Projects](https://ossp-updates.beehiiv.com/) - Newsletter covering updates across Swift open source projects.
+- [Storefront Brief](https://fortune-insight.onrender.com/shop/brief/index.html) - English weekly on iOS/indie App Store fees, ASO, and storefront ops. [RSS](https://fortune-insight.onrender.com/shop/brief/feed.xml) · [Issue 1](https://fortune-insight.onrender.com/shop/brief/issue-001-en.html).
 - [Awesome iOS Interview](https://github.com/dashvlas/awesome-ios-interview) - Interview-focused iOS and Swift question collection.
 - [awesome-macOS](https://github.com/iCHAIT/awesome-macOS) - Curated list of macOS apps and tools.
 - [example-ios-apps](https://github.com/jogendra/example-ios-apps) - Example iOS apps and features for learning by reference.
