@@ -613,6 +613,7 @@ A curated list of Swift packages, libraries, tools, and learning resources for A
 
 - [Swift Package Index](https://swiftpackageindex.com/) - Discover Swift packages by platform, compatibility, and maintenance status.
 - [Open Source Updates for Swift Projects](https://ossp-updates.beehiiv.com/) - Newsletter covering updates across Swift open source projects.
+- [visionOS.fan](https://visionos.fan/) - Weekly newsletter covering Apple Vision Pro and visionOS updates, apps, developer tips, and open-source projects.
 - [Awesome iOS Interview](https://github.com/dashvlas/awesome-ios-interview) - Interview-focused iOS and Swift question collection.
 - [awesome-macOS](https://github.com/iCHAIT/awesome-macOS) - Curated list of macOS apps and tools.
 - [example-ios-apps](https://github.com/jogendra/example-ios-apps) - Example iOS apps and features for learning by reference.
